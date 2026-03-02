@@ -1,0 +1,24 @@
+/* variables.css */
+:root {
+  --font-primary: "Inter", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  --color-bg: #0f172a;
+  --color-bg-card: #1e293b;
+  --color-bg-hover: #334155;
+  --color-border: #334155;
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+  --color-primary: #0ea5e9;
+  --color-primary-hover: #38bdf8;
+  --color-accent: #d946ef;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 20px rgba(14, 165, 233, 0.3);
+
+  --transition: 0.2s ease;
+}
